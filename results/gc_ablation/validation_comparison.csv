@@ -1,0 +1,5 @@
+model,mode,lr,dense_dropout,best_val_mse,best_epoch,epochs_run,seed,weight_decay,gc_references,deviation
+3a_original_signed,3a,0.0005,0.2,0.2962801972675259,21,29,42,0.001,"{'Leaf': 0.23, 'Proto': 0.5}",signed
+3a_genome_signed,3a,0.0005,0.2,0.30180005339568905,21,29,42,0.001,"{'Leaf': 0.3411764705882353, 'Proto': 0.4764705882352941}",signed
+3a_genome_abs,3a,0.0005,0.2,0.3163938666447321,20,28,42,0.001,"{'Leaf': 0.3411764705882353, 'Proto': 0.4764705882352941}",absolute
+3a_original_abs,3a,0.0005,0.2,0.3169712851841706,21,29,42,0.001,"{'Leaf': 0.23, 'Proto': 0.5}",absolute
