@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 458" width="950" height="458" font-family="Arial, sans-serif"><title>Held-out R² across five model variants</title><rect width="950" height="458" rx="14" fill="#F6F8FA"/>
+<text x="32" y="42" font-size="25" fill="#192E44" font-weight="700" text-anchor="start">Test R² by assay</text>
+<rect x="510" y="28" width="15" height="15" rx="3" fill="#00756B"/>
+<text x="532" y="42" font-size="16" fill="#192E44" font-weight="400" text-anchor="start">Tobacco leaf</text>
+<rect x="694" y="28" width="15" height="15" rx="3" fill="#97451F"/>
+<text x="716" y="42" font-size="16" fill="#192E44" font-weight="400" text-anchor="start">Maize protoplast</text>
+<path d="M315 74v327" stroke="#D5DFE6"/>
+<text x="315" y="430" font-size="15" fill="#192E44" font-weight="400" text-anchor="middle">0.0</text>
+<path d="M452 74v327" stroke="#D5DFE6"/>
+<text x="452" y="430" font-size="15" fill="#192E44" font-weight="400" text-anchor="middle">0.2</text>
+<path d="M589 74v327" stroke="#D5DFE6"/>
+<text x="589" y="430" font-size="15" fill="#192E44" font-weight="400" text-anchor="middle">0.4</text>
+<path d="M726 74v327" stroke="#D5DFE6"/>
+<text x="726" y="430" font-size="15" fill="#192E44" font-weight="400" text-anchor="middle">0.6</text>
+<path d="M863 74v327" stroke="#D5DFE6"/>
+<text x="863" y="430" font-size="15" fill="#192E44" font-weight="400" text-anchor="middle">0.8</text>
+<text x="30" y="111" font-size="17" fill="#192E44" font-weight="600" text-anchor="start">2a   Host at input</text>
+<rect x="315" y="87" width="474.17835746937817" height="15" rx="3" fill="#00756B"/>
+<text x="798.1783574693782" y="100" font-size="15" fill="#00756B" font-weight="700" text-anchor="start">0.692</text>
+<rect x="315" y="109" width="462.6977413170507" height="15" rx="3" fill="#97451F"/>
+<text x="786.6977413170507" y="122" font-size="15" fill="#97451F" font-weight="700" text-anchor="start">0.675</text>
+<text x="30" y="176" font-size="17" fill="#192E44" font-weight="600" text-anchor="start">2b   Host at dense layer</text>
+<rect x="315" y="152" width="471.42396687297037" height="15" rx="3" fill="#00756B"/>
+<text x="795.4239668729704" y="165" font-size="15" fill="#00756B" font-weight="700" text-anchor="start">0.688</text>
+<rect x="315" y="174" width="440.1392998432142" height="15" rx="3" fill="#97451F"/>
+<text x="764.1392998432142" y="187" font-size="15" fill="#97451F" font-weight="700" text-anchor="start">0.643</text>
+<text x="30" y="241" font-size="17" fill="#192E44" font-weight="600" text-anchor="start">2c   Host-specific heads</text>
+<rect x="315" y="217" width="462.84403851911475" height="15" rx="3" fill="#00756B"/>
+<text x="786.8440385191147" y="230" font-size="15" fill="#00756B" font-weight="700" text-anchor="start">0.676</text>
+<rect x="315" y="239" width="445.28675640329953" height="15" rx="3" fill="#97451F"/>
+<text x="769.2867564032995" y="252" font-size="15" fill="#97451F" font-weight="700" text-anchor="start">0.650</text>
+<text x="30" y="306" font-size="17" fill="#192E44" font-weight="600" text-anchor="start">3a   GC deviation at input</text>
+<rect x="315" y="282" width="450.9724189804317" height="15" rx="3" fill="#00756B"/>
+<text x="774.9724189804317" y="295" font-size="15" fill="#00756B" font-weight="700" text-anchor="start">0.658</text>
+<rect x="315" y="304" width="432.01431242754825" height="15" rx="3" fill="#97451F"/>
+<text x="756.0143124275482" y="317" font-size="15" fill="#97451F" font-weight="700" text-anchor="start">0.631</text>
+<text x="30" y="371" font-size="17" fill="#192E44" font-weight="600" text-anchor="start">3b   GC deviation at dense layer</text>
+<rect x="315" y="347" width="435.21366863769117" height="15" rx="3" fill="#00756B"/>
+<text x="759.2136686376912" y="360" font-size="15" fill="#00756B" font-weight="700" text-anchor="start">0.635</text>
+<rect x="315" y="369" width="408.02001495607095" height="15" rx="3" fill="#97451F"/>
+<text x="732.020014956071" y="382" font-size="15" fill="#97451F" font-weight="700" text-anchor="start">0.596</text>
+</svg>
