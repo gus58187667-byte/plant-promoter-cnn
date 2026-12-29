@@ -1,0 +1,32 @@
+# Local development
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.env*
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+
+# Local inputs, external sources and generated output
+/data/
+/Synthetic-Promoter-*/
+/compare_results/
+/six_model_results/
+/final_experiment_results/
+/host_cnn_results/
+/genome_gc/
+*.tsv
+*.csv
+!/results/**/*.csv
+*.pth
+*.pt
+*.ckpt
+*.npz
+*.gz
+*.zip
+*.log
